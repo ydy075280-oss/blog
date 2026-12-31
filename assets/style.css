@@ -333,3 +333,88 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+/* 邮件 / RSS 订阅模块（Follow.it） */
+.subscribe-box {
+  margin-top: 56px;
+  padding: 28px 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.subscribe-box-title {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.subscribe-box-desc {
+  margin: 0 0 18px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.subscribe-box-form {
+  display: flex;
+  gap: 10px;
+}
+
+.subscribe-box-form input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 44px;
+  padding: 0 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 0.92rem;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.subscribe-box-form input:focus {
+  border-color: var(--accent);
+  background: #ffffff;
+}
+
+.subscribe-box-form button {
+  flex: 0 0 auto;
+  height: 44px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.subscribe-box-form button:hover {
+  background: var(--accent);
+}
+
+.subscribe-box-meta {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--subtle);
+}
+
+.subscribe-box-meta a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .subscribe-box {
+    padding: 22px 18px;
+  }
+  .subscribe-box-form {
+    flex-direction: column;
+  }
+}
