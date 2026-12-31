@@ -104,16 +104,15 @@ a {
   display: flex;
   flex-direction: column;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
+  border: none;
+  border-radius: 10px;
   padding: 26px 24px;
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .post-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent);
-  box-shadow: 0 12px 28px rgba(28, 26, 23, 0.06);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(28, 26, 23, 0.08);
 }
 
 .card-meta {
@@ -282,13 +281,14 @@ a {
   gap: 6px;
   padding: 16px 18px;
   border-radius: 10px;
-  border: 1px solid var(--border);
+  border: none;
   background: var(--surface);
-  transition: border-color 0.2s;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .post-nav-item:hover {
-  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(28, 26, 23, 0.07);
 }
 
 .post-nav-item.next {
@@ -334,13 +334,13 @@ a {
   }
 }
 
-/* 邮件 / RSS 订阅模块（Follow.it） */
+/* 邮件 / RSS 订阅模块（Follow.it，无边框纯净卡片） */
 .subscribe-box {
   margin-top: 56px;
   padding: 28px 30px;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
+  border: none;
+  border-radius: 10px;
 }
 
 .subscribe-box-title {
@@ -366,17 +366,17 @@ a {
   height: 44px;
   padding: 0 15px;
   border-radius: 8px;
-  border: 1px solid var(--border);
+  border: none;
   background: var(--bg);
   color: var(--ink);
   font-size: 0.92rem;
   outline: none;
-  transition: border-color 0.2s, background 0.2s;
+  transition: background 0.2s, box-shadow 0.2s;
 }
 
 .subscribe-box-form input:focus {
-  border-color: var(--accent);
   background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(28, 26, 23, 0.12);
 }
 
 .subscribe-box-form button {
