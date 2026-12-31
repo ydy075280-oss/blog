@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<section class="blog-header">
+  <h1>洞察画廊</h1>
+  <p>{{ site.description }}</p>
+</section>
+
+<section class="cards-grid">
+  {%- for post in site.posts -%}
+  <a class="post-card" href="{{ post.url | relative_url }}">
+    <div class="card-meta">
+      <span class="card-tag">{{ post.tag | default: "随笔" }}</span>
+      <span class="card-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+    </div>
+    <h2 class="card-title">{{ post.title }}</h2>
+    <p class="card-excerpt">
+      {%- if post.summary and post.summary != "" -%}
+        {{ post.summary }}
+      {%- else -%}
+        {{ post.content | strip_html | strip_newlines | truncate: 110 }}
+      {%- endif -%}
+    </p>
+    <span class="card-more">阅读全文 →</span>
+  </a>
+  {%- endfor -%}
+</section>

@@ -1,0 +1,37 @@
+title: "YANGZHI · 洞察"
+description: "关于社会、设计、政治哲学的观察与思考"
+lang: zh-CN
+timezone: Asia/Shanghai
+
+# 默认使用 GitHub Pages 子路径；
+# 以后绑定独立域名（如 blog.youngyy.me）时：
+#   1. 在 GitHub 仓库 Settings → Pages 中填写 Custom domain: blog.youngyy.me
+#   2. 把下面两行改为 url: "https://blog.youngyy.me" 和 baseurl: ""
+url: "https://ydy075280-oss.github.io"
+baseurl: "/blog"
+
+# 个人网站主站地址（用于顶部返回主站）
+main_site_url: "https://www.youngyy.me"
+
+# 允许当前/跨时区日期的文章正常发布
+future: true
+
+permalink: /posts/:slug/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .obsidian

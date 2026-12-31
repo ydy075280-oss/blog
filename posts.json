@@ -1,0 +1,17 @@
+---
+layout: null
+---
+[
+{%- for post in site.posts -%}
+  {
+    "slug": {{ post.slug | jsonify }},
+    "title": {{ post.title | jsonify }},
+    "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
+    "posted": {% if post.posted %}{{ post.posted | jsonify }}{% else %}{{ post.date | date: "%Y-%m-%d %H:%M:%S" | jsonify }}{% endif %},
+    "tag": {{ post.tag | default: "随笔" | jsonify }},
+    "summary": {{ post.summary | default: "" | jsonify }},
+    "url": {{ post.url | absolute_url | jsonify }},
+    "html": {{ post.content | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]
